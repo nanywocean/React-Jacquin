@@ -15,7 +15,7 @@ type CardProps = {
 
 
 
-function Card({ 
+function Card({
   id,
   imgProdutos,
   nome,
@@ -33,19 +33,19 @@ function Card({
         />
       </figure>
       <h2>
-        <Link to= {`/detalheProduto/${id}`}>{nome}</Link>
+        <Link to={`/detalheProduto/${id}`}>{nome}</Link>
       </h2>
       <p className="card_desc">
         {descricao}
       </p>
       <p className="card_rodape">
         <data value={valor}>R$ {valor} / kg</data>
-        <span className="card_av">
+        {/* <span className="card_av">
           <img src={iconeUsuario} />
           <data value={quantidadeAvaliacoes}>{quantidadeAvaliacoes}</data>
           <img src={iconeEstrela} />
           <data value={nota}>{nota}</data>
-        </span>
+        </span> */}
       </p>
     </article>
 
